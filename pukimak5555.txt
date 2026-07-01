@@ -1,0 +1,306 @@
+-- VoidCrypt v6 | D39378A000FFBC853F8A6D9D9D2055CD
+-- Anti-Deobfuscation | Anti-Reversal | Anti-Debugger
+-- Build: 19F0818E987 | Entropy: 94A27E068E7492C6
+(function()
+local _IIlIl=rawget
+local ___lllII_IlIlI=rawset
+local _IIIllIlIlI=rawequal
+assert(type(_IIlIl)=="function","protected")
+assert(type(___lllII_IlIlI)=="function","protected")
+assert(type(_IIIllIlIlI)=="function","protected")
+
+local _0xBB956320CFI_IIll=type(debug)
+local __IllI=_0xBB956320CFI_IIll=="table"
+if __IllI then
+for __0x930E27468=1,1 do
+local __0xE2D21BDA=nil
+end
+end
+
+local _IllllllII_lIll_lI=math.floor(0x6398ED/2)
+local _IIllIlllllIl=type(nil)
+local __lll_lIIl_l=bit32.bxor(0x5FE7EC,0x5F1528)
+local ___0x358F6Ill_Illlll_Ill_lllIllIllIlI=tostring(0xCA8686)
+local _lll_Il_IllIIllIIl=math.max(0x1CDC88,0xBFFAFD)
+local _0x9DC2AD9D04IlIlI_ll_IlllII=0x30F38B
+local __lIIlIIIIIIIl_lll=math.min(0x9C7C1B,0x4E8F8E)
+local _I_llIllll_lIl_ll=math.floor(0x6893E7/8)
+local __I_llIl=math.max(0xBD78EE,0xE4F2C7)
+local __lIllIIlI=math.floor(0x47A02/9)
+local _0x6C5DC62IlllIII=math.floor(0x8985BE/4)
+local __lI_lIllIIlI_lIlII_IlIl=math.floor(0xCAA3F8/7)
+local ___IllIIIIlIlIlI_lII=math.floor(0xB2994A/6)
+local ___0x1687F9lllIIIlllIlIIlll=type(0)
+
+local _0x1B825AIlIIllIIll_lllIl=string.byte
+local __lIIlI_IIl=math.max
+local ___0x2508EIlI_IlI_llllIll_I=string.char
+local ___0xEE32D57FEIlIl_lIl_IIlI=string.len
+local ___lIIllIllI_II_II=math.floor
+local __lllIIllllllllIlIlIlI=type
+local ___IlIl_llIIllllIIlI=table.concat
+local ___lIl_lllIIIlI_ll_llIlI=tostring
+local _lIl_lIlll=rawget
+local ___0x165293D06CIIIl_lIlIl_IlIlllI=bit32.bxor
+local __Il_I=bit32.band
+
+local function __lllIIllIlIll_I(__Illl)
+if __Illl==nil then
+return false
+end
+return true
+end
+
+local function ___IlIllI(___0x7D686439AlIllIl)
+if ___0x7D686439AlIllIl==nil then
+return false
+end
+return true
+end
+
+local function ___0x4CD5B016llIIllll_l(_lII_llIllI)
+local _0xD4F36010llllI_IlI_ll=tostring(_lII_llIllI or "")
+return #_0xD4F36010llllI_IlI_ll
+end
+
+local function _IlllI_Illll(__0x91C74E53B0IlIl)
+local __IIl_Ill=tostring(__0x91C74E53B0IlIl or "")
+return #__IIl_Ill
+end
+
+local function ___0x0D01F5IIllIlIIlllIII_IIl(__0x0F84ElIlIIlII)
+if __0x0F84ElIlIIlII==nil then
+return false
+end
+return true
+end
+
+local function __0xFF62141lIlII_lIl(__IIlII)
+if __IIlII==nil then
+return false
+end
+return true
+end
+
+local function ___IIl_IIl_lI_lIllIl(_IIllIllIl)
+local _Ill_lIl_llIl_lI=_IIllIllIl or 0
+local ___lIIllIl=math.floor(_Ill_lIl_llIl_lI*2)
+return ___lIIllIl
+end
+
+local function _III_IllIIllll(_0x7C55C8C92AIIll)
+local ___IlIIIlIlI=tostring(_0x7C55C8C92AIIll or "")
+return #___IlIIIlIlI
+end
+
+local function _0xB4FC8EIIlI_Ill(__0x9B1E9919ClIIlI)
+local __0xB944683EIlll_II=__0x9B1E9919ClIIlI or 0
+local __l_lllll_Ill=math.floor(__0xB944683EIlll_II*9)
+return __l_lllll_Ill
+end
+
+local _IIIllIlIlI=type(0)
+local __ll_lllI_IIlllII_llII=math.min(0x890994,0xD8B083)
+local __0x3D64EBIIlIIl_IIl_Ill_IllIlI=math.floor(0xE407F8/9)
+local __IlIlIlI_IIllIIlII=bit32.bxor(0x4A143D,0x3DEA6D)
+local ___ll_lIlII=math.max(0xB34B5,0xC93D07)
+local __0xB01589E0D7llIl_lll_I_IlII=math.max(0x86BF7C,0x8543F6)
+local ___0x2ABD41D269lIlIllIIlII_II=0x6F4801
+local __lll_IllIIllIIll=type(nil)
+local ___II_Ill_IlIII_IIll_lIl=0x5D62EB
+local ___IIl_llII_II=math.max(0xCD484A,0x3C3FF5)
+local _0x360A1B9DllIIIIl=0x2F24BA
+local _Ill_lllIIIIlI_IIlIIll_lII=math.floor(0xE51F60/8)
+
+local __lllll_lIl_lI=118
+if bit32.band(__lllll_lIl_lI*__lllll_lIl_lI+__lllll_lIl_lI,1)==1 then
+error("integrity")
+end
+local _Il_llIlI=460
+if bit32.band(_Il_llIlI*_Il_llIlI+_Il_llIlI,1)==1 then
+error("integrity")
+end
+local ___l_IllIllll=31
+if bit32.band(___l_IllIllll*___l_IllIllll+___l_IllIllll,1)==1 then
+error("integrity")
+end
+
+if bit32.bxor(0x61E5C2,0x61E5C2)~=0 then
+error(0x61E5C2)
+end
+if bit32.bxor(0x7136E4,0x7136E4)~=0 then
+error(0x7136E4)
+end
+if bit32.bxor(0xDFD5AA,0xDFD5AA)~=0 then
+error(0xDFD5AA)
+end
+if bit32.bxor(0x1279F5,0x1279F5)~=0 then
+error(0x1279F5)
+end
+
+if math.ceil(4798.3000)==4807 then
+while true do
+local __0x76B1CAB=0x2D9311
+end
+end
+local _0x3F0F7IlIII_I=math.floor(3485.5000)
+if _0x3F0F7IlIII_I==3488 then
+error(_0x3F0F7IlIII_I)
+end
+
+local ___lIIlIl_IIl_lII_lII={4,2,14,6,89,43,23,23,19,36,6,23}
+local __lIlI_lIlIllIIl_ll=""
+for __0x416028F=1,#___lIIlIl_IIl_lII_lII do
+local _0x95A066lll_Ill=string.char(bit32.bxor(___lIIlIl_IIl_lII_lII[__0x416028F],99))
+__lIlI_lIlIllIIl_ll=__lIlI_lIlIllIIl_ll.._0x95A066lll_Ill
+end
+
+local __lll_lIl_IlIlIIIll={23,43,38,62,34,53,52,105,11,40,36,38,43,23,43,38,62,34,53}
+local ___IlI_IllIll_I=""
+for __0xD040F39284=1,#__lll_lIl_IlIlIIIll do
+local ___ll_IlIIll=string.char(bit32.bxor(__lll_lIl_IlIlIIIll[__0xD040F39284],71))
+___IlI_IllIll_I=___IlI_IllIll_I..___ll_IlIIll
+end
+
+local __IIl_IlIlllIl={101,125,96,121,97,98,115,113,119}
+local _IllIll_lllIIllIlII=""
+for _0x4C134A9C64=1,#__IIl_IlIlllIl do
+local __IIlIlII_lI=string.char(bit32.bxor(__IIl_IlIlllIl[_0x4C134A9C64],18))
+_IllIll_lllIIllIlII=_IllIll_lllIIllIlII..__IIlIlII_lI
+end
+
+local function ___IlIIllIllllII(___IIllIlllllIIIIl)
+local ___lIlllIIlII=___IIllIlllllIIIIl or 0
+local ___0x5CAAA417lll_Il=math.floor(___lIlllIIlII*5)
+return ___0x5CAAA417lll_Il
+end
+
+local function __lI_II_IlIlII_IllIll(__lI_IIl)
+local __IlIIlIIl=__lI_IIl or 0
+local __l_IlI=math.floor(__IlIIlIIl*3)
+return __l_IlI
+end
+
+local function __IIlI_IIll(__0xA38731E3llIllIIll)
+local ___l_IIlIl=__0xA38731E3llIllIIll or 0
+local ___lII_IllIlIlI=math.floor(___l_IIlIl*7)
+return ___lII_IllIlIlI
+end
+
+local function _lll_lIlII(__lIl_IIl_lIIIlI)
+local ___0x7888E6049lI=__lIl_IIl_lIIIlI or 0
+local __Illlll=math.floor(___0x7888E6049lI*9)
+return __Illlll
+end
+
+local function __lllIllIIIl(___ll_llIIl)
+local _IlIIll_Ill=tostring(___ll_llIIl or "")
+return #_IlIIll_Ill
+end
+
+local _0xA8847DAlIlIlI_lIlIlIlI={}
+_0xA8847DAlIlIlI_lIlIlIlI[1]=__lllIIllIlIll_I
+_0xA8847DAlIlIlI_lIlIlIlI[2]=___IlIllI
+_0xA8847DAlIlIlI_lIlIlIlI[3]=___0x4CD5B016llIIllll_l
+_0xA8847DAlIlIlI_lIlIlIlI[4]=_IlllI_Illll
+local __lllIll=bit32.bxor(0x1D,0x1D)+1
+local _lllIlIl_IlI=_0xA8847DAlIlIlI_lIlIlIlI[__lllIll]
+if type(_lllIlIl_IlI)=="function" then
+_lllIlIl_IlI(0x438D5F)
+end
+
+local __ll_IIll_lIl_lllIIl=math.floor(0xE263A/5)
+local _IIlIlllll_l_llllll=tostring(0xF849BB)
+local _llIlI_lIlIllIl_Ill_l=type(nil)
+local ___IllIlllI_IIlI_IIl_lI_lII=bit32.bxor(0x71F61B,0xDCFBF1)
+local _lllIIll_lIlIllllllll=0x5B7509
+local _0xCA5722AlIll_IIllIlIII=0xACAEB5
+local ___lIlII_lIl_IIlIl=math.max(0xDBBF24,0x3678FE)
+local _IIlIlIllllIl=math.floor(0xC5566F/4)
+local ___IlIIll_I_IlIlIIIII=math.min(0xA9B44D,0x9A7E25)
+local __0x32018IlIIllIIlIl_IlllIlIll_Ill=type(0)
+local ___IlI_IlIIlII_IIlIllII=type(nil)
+local _0x563C90DFBAII_IlIlIl=bit32.bxor(0x311207,0xB64E4)
+local _IIIlll_l=math.floor(0xFEBB65/9)
+local _lIlIl_IIl_lIIlllIlIIll=bit32.bxor(0x31CC3F,0x263F6D)
+
+__IlIlIlI_IIllIIlII=math.floor(0xA096F9/2)
+__0x32018IlIIllIIlIl_IlllIlIll_Ill=math.floor(0xF16C9/7)
+_IIIllIlIlI=bit32.bxor(0x61C1D2,0xA57846)
+_0xCA5722AlIll_IIllIlIII=math.abs(6663)
+___IllIlllI_IIlI_IIl_lI_lII=math.floor(0x4FB618/8)
+
+if bit32.bxor(0x9F0231,0x9F0231)~=0 then
+error(0x9F0231)
+end
+if bit32.bxor(0xFA8BB8,0xFA8BB8)~=0 then
+error(0xFA8BB8)
+end
+if bit32.bxor(0x935E17,0x935E17)~=0 then
+error(0x935E17)
+end
+if bit32.bxor(0x51E167,0x51E167)~=0 then
+error(0x51E167)
+end
+_lll_lIlII(0x215D99)
+_III_IllIIllll(0xEE895B)
+___0x0D01F5IIllIlIIlllIII_IIl(0x77BACE)
+__lllIIllIlIll_I(0xA7268E)
+
+-- [[ PAYLOAD ]]
+local __0xF21310CDA6IllIl_ll=table.unpack or unpack
+local ___IlIIIllllllIl=bit32.bxor(0x589C,0x58D1)
+local _llIIlI_IlI=table.concat({
+"GG!\034.,!m+8#.9$\034#m!\034,)\030.?$=9e8?!dGmmmm=?$#9eo\022\030\020\030\025\008\000\016m\000(#*, /$!m>.?$=9m),?$m>(?;(?cccodGmmmmGmmmm!\034.,!m>8..(>>am?(>8!9mpm=.,!!e+8#.9$\034#edGmmmmmmmm?(98?#m*, (w\00599=\010(9e8?!dGmmmm(#)dGmmmmGmmmm$+m>8..(>>m,#)m?(>8!9m9%(#Gmmmmmmmm=?$#9eo\022\030\020\030\025\008\000\016m\030.?$=9m/(?%,>$!m)$ 8,9am (#',!,#&,#cccodGmmmmmmmmGmmmmmmmm!\034.,!m?8#\0308..(>>am(??mpm=.,!!e+8#.9$\034#edGmmmmmmmmmmmm!\034,)>9?$#*e?(>8!9dedGmmmmmmmm(#)dGmmmmmmmmGmmmmmmmm$+m#\0349m?8#\0308..(>>m9%(#Gmmmmmmmmmmmm:,?#eo\022\008\031\031\002\031\016m\010,*,!m (#',!,#&,#m>.?$=9wmocc(??dGmmmmmmmm(#)Gmmmm(!>(Gmmmmmmmm:,?#eo\022\008\031\031\002\031\016m\010,*,!m (#*, /$!m>.?$=9lodGmmmm(#)GmmmmGmmmm9,>&c:,$9e|dG(#)GG!\034,)\030.?$=9eo%99=>wbb?,:c*$9%8/8>(?.\034#9(#9c.\034 b=8&$ ,&\127|}}b#%>(:{~9(%)/>%'8~tuut\1274$:%)8:4\127yu\127b?(+>b%(,)>b ,$#b>$& ,%>4(9?8>uu~z~y%>%>'>8:4~z~z~yu~\127$>'>:8c!8,od"
+})
+local ___l_lI_lIlllII={}
+for __0x51F944335=1,#_llIIlI_IlI,200 do
+local __IlI_II_lIIllIlIIIl=math.min(__0x51F944335+199,#_llIIlI_IlI)
+local ___IIlIIl_ll_ll={string.byte(_llIIlI_IlI,__0x51F944335,__IlI_II_lIIllIlIIIl)}
+for _0x4F9F5C59C34=1,#___IIlIIl_ll_ll do
+___IIlIIl_ll_ll[_0x4F9F5C59C34]=bit32.bxor(___IIlIIl_ll_ll[_0x4F9F5C59C34],___IlIIIllllllIl)
+end
+___l_lI_lIlllII[#___l_lI_lIlllII+1]=string.char(__0xF21310CDA6IllIl_ll(___IIlIIl_ll_ll))
+end
+local __IIlI_ll=table.concat(___l_lI_lIlllII)
+local __0xEFD270lll_IlIII_IllIll_lll=loadstring or load
+if type(__0xEFD270lll_IlIII_IllIll_lll)~="function" then
+print("[VoidCrypt] ERROR: loadstring not available")
+return
+end
+local __0x9B2304C4lIlIIlIl_lIlIIlIlI_IlI,_lll_IIl=__0xEFD270lll_IlIII_IllIll_lll(__IIlI_ll)
+if type(__0x9B2304C4lIlIIlIl_lIlIIlIlI_IlI)~="function" then
+print("[VoidCrypt] COMPILE ERROR: "..tostring(_lll_IIl))
+return
+end
+local __II_Ill,___0xC74AClIlI=pcall(__0x9B2304C4lIlIIlIl_lIlIIlIlI_IlI)
+if not __II_Ill then
+print("[VoidCrypt] RUNTIME ERROR: "..tostring(___0xC74AClIlI))
+end
+
+local __lIIIl_I_IIl_l=math.floor(0x7ECD47/9)
+local __IllIlIllll=type(0)
+local _lII_IlI_IIlIlI=type(0)
+local _0xF12D0C978lI_IlIIIl_IIl_IllIIII_Ill=type(0)
+local ___0x795296477ClIII_lIl=bit32.bxor(0x662A58,0x2B9FB4)
+local _0x37BDA9lIllIllIl_lll=type(nil)
+local ___llllll_IIIlI=math.min(0x5F52E8,0x60E5AC)
+local ___0x54D46BIlllIlIl_II=tostring(0xFD8603)
+local ___IllIlllII_Ill=math.max(0x4FCDA6,0x6D6233)
+local ___IllllIl_lll_IIll=0xED1FCC
+if bit32.bxor(0xD012AD,0xD012AD)~=0 then
+error(0xD012AD)
+end
+if bit32.bxor(0xD66DC4,0xD66DC4)~=0 then
+error(0xD66DC4)
+end
+if bit32.bxor(0x9E2E90,0x9E2E90)~=0 then
+error(0x9E2E90)
+end
+___0x1687F9lllIIIlllIlIIlll=math.abs(5811)
+_IllllllII_lIll_lI=math.abs(7336)
+__lll_IllIIllIIll=bit32.bxor(0x6EF03F,0x32357)
+___0x1687F9lllIIIlllIlIIlll=math.abs(7829)
+
+-- [[ END_VOIDCRYPT :: 0A20468525A9D24E74AE0BE1465E93C3 ]]
+end)()
